@@ -1,5 +1,7 @@
 # Transformers, Continued Pretraining y Fine-Tuning en español
 
+> **English:** Three chained labs on Spanish financial text: pretrained Transformers (BETO, RoBERTuito, zero-shot NLI), continued pretraining of SmolLM2-135M (perplexity cut by more than half) and supervised fine-tuning of BETO for sentiment analysis (macro F1 0.651 on tweets and 0.663 on financial sentences).
+
 Tercera entrega del curso de Procesamiento de Lenguaje Natural (NLP) de la Maestría en Ciencia de Datos (UPB). Son tres laboratorios encadenados sobre texto financiero colombiano: primero se usan Transformers preentrenados sin entrenar nada, después se adapta un modelo generativo a un dominio nuevo (CPT) y al final se afina un encoder para una tarea de clasificación (SFT).
 
 Los tres notebooks se ejecutaron en Google Colab con GPU Tesla T4 y conservan sus salidas.

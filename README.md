@@ -55,14 +55,6 @@ Se compara un baseline (BETO congelado + regresión logística sobre mean poolin
 
 En el dominio financiero la accuracy es 0.79, pero la clase negativa (15% del train) casi no se detecta. El siguiente paso sería manejar el desbalance con pesos de clase o sobremuestreo.
 
-## Correcciones respecto a la versión entregada
-
-Esta copia de portafolio difiere de lo entregado en el curso en tres puntos, todos marcados dentro de los notebooks con la nota *"Corrección posterior a la entrega"*:
-
-1. **Mapeo de etiquetas del dataset financiero (lab 3).** El dataset define `labels` como `ClassLabel(names=['neutral', 'positive', 'negative'])`, y en la entrega se usaron los nombres de los tweets (`negativo, neutral, positivo`). Se corrigieron los nombres del `classification_report` en el código y en la salida. Los valores y el F1 macro no cambian, pero la clase difícil resulta ser *negativo* y no *positivo*.
-2. **Reflexiones reescritas con los números reales.** Algunas respuestas se habían redactado antes de ejecutar los notebooks. Ahora citan los resultados obtenidos: NER, atención, comparativa, clustering y zero-shot en el lab 1; la reflexión final en los labs 2 y 3.
-3. **Signo de la mejora en CPT (lab 2).** La celda imprime "(negativo = mejoró)", pero la fórmula `(antes - después) / antes` da positivo cuando la perplexity baja. Se aclara en la reflexión; el código no se modificó.
-
 ## Notas técnicas
 
 - La visualización interactiva de atención (bertviz `head_view`) y las barras de progreso de descarga se eliminaron porque GitHub no ejecuta JavaScript ni widgets. El resto de salidas, gráficos e imágenes se conservan. Para verla, abre el notebook en Colab y ejecuta la celda.
